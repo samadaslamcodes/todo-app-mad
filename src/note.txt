@@ -1,0 +1,14 @@
+use efffect lecture 
+
+import react kro
+
+
+function app(){
+    return (
+        <h1> SAMAD<h1>
+    )
+}
+
+export default app;
+
+
